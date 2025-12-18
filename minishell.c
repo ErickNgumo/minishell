@@ -21,12 +21,8 @@ int main(){
             input[strcspn(input,"\n")] = 0;
             //Check if input is exit to exit
             if (strcmp(input, "exit") == 0){
-                printf("Goodbye\n");
                 break;
-            }
-            
-       
+            }                   
         }
-        printf("The statement you typed is %s\n", input);
     }
 }
